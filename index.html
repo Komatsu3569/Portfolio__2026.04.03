@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="portfolio.css">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+ <title>Komatsu Masaharu</title>
+</head>
+<body>
+<header>
+    <div class="flex header">
+        <h1>Komatsu Masaharu</h1>
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <label for="menu-toggle" class="menu-button"><i class="fa-solid fa-bars"></i></label>
+        <nav class="menu flex">
+          <a href="#profile" class="menu-items">プロフィール</a>
+          <a href="#carrer" class="menu-items">経歴概要</a>
+          <a href="#skills" class="menu-items">スキル</a>
+          <a href="#hobbies" class="menu-items">趣味</a>
+          <a href="#portfolio" class="menu-items">ポートフォリオ</a>
+        </nav>
+    </div> 
+</header>
+
+<main>
+ <div class="first-photo-frame">
+  <img class="first-photo" src="introduction-img1.jpg" alt="自撮り写真">
+  <p>
+    <span id="front-portfolio" class="photo-text">po<span id="portfolio-color">rt</span></span>
+    <span id="back-portfolio"  class="photo-text"><span id="portfolio-color">fol</span>io</span>
+  </p>
+ </div>
+ <div id="profile" class="section-container">
+  <h2>Profile</h2>
+  <div class="introduce-whole flex">
+   <table border=0 id="portfolio-infomation">
+    <tr>
+      <td>クリエイターネーム</td>
+      <td>小松</td>
+    </tr>
+    <tr>
+      <td>年齢</td>
+      <td>19歳</td>
+    </tr>
+    <tr>
+      <td>出身</td>
+      <td>長野県</td>
+    </tr>
+    <tr>
+      <td>学歴</td>
+      <td>信州大学<span class="exception">医学部保健学科</span> 検査技術科学専攻在学中</td>
+    </tr>
+   </table>
+   <div id="photo2"> 
+     <img id="muscle" src="introduction-img2.jpg" alt="ムキムキ">
+     <p class="cool">★　★　☆</p>
+   </div>
+
+  </div>
+ </div>
+ <div id="carrer" class="section-container">
+  <h2>Carrer</h2>
+  <div class="schoole flex">
+   <p>長野県内の公立高校</p>
+   <p>
+     <i class="right fa-solid fa-angle-right"></i>
+     <i class="down fa-solid fa-angle-down"></i>
+   </p>
+   <p>信州大学医学部保健学科検査技術科学</p>
+  </div>
+  <h3>Ｑ．なぜITと関係ない保健学科に？</h3>
+  <p class="carrer-reason A">Ａ．エンジニアとして勉強することを想定していなかったからです！</p>
+  <p class="carrer-reason">私は元々医学部医学科に進学して医者になりたかったのですが、3年から始めた受験勉強で医学科に行けるはずもなく...。<br>
+    高校では物理を先行しており、数学・物理・化学の偏差値は60を突破しましたが、国語・英語・地理・情報の偏差値はそれぞれそれぞれ47、51、53、53と全くできませんでした。<br>
+    物理を先行したのは数学が得意だったからです。ですが結局偏差値は医学科には届かなかったため、生物の方を先行すれば大学の勉強も有利になりましたね。<br>
+    将来は給料が高い仕事に就きたく、検査技術師の勉強と並行してインフラエンジニアの勉強もしています！
+  </p>
+  </div>
+  <div id="skills" class="section-container">
+    <h2>Skills</h2>
+    <h3>HTML/CSS　<i class="html-icon fa-brands fa-html5"></i>　<i class="css-icon fa-brands fa-css3-alt"></i></h3>
+    <p>独学で学習　仕事数０</p>
+    <h3>JavaScript　<i class="javascript-icon fa-brands fa-js"></i></h3>
+    <p>独学で学習中</p>
+  </div>
+  <div id="hobbies" class="section-container">
+    <h2>Hobbies</h2>
+    <div class="hobby flex">
+       <div class="hobby-items">
+        <h3>サッカー</h3>
+        <p>私は小学校１年生からサッカーを始めており、もう13年プレイしています。
+          しかし、小学校時代は遊び感覚で身の入れた練習をしなかったため、全くうまくなれず、
+          自分は下手だと自認し自主練も力が入らず、ずっとベンチでした(涙)。ただサッカーが好きなので大学まで続けています！
+        </p>
+       </div>
+       <div class="hobby-items">
+        <h3>筋トレ</h3>
+        <p>サッカーをやっていたため体作りには中学の時から始めていました。
+          中高は自重トレで鍛えましたが、実家暮らしで食事管理がうまくできておらず継続もできなかったため、細かったです。
+          今も細いですが、大学では体育館のマシーンも使いながら食事管理にも力を入れて頑張っています！        </p>
+      </div>
+    </div>
+   </div>
+   <div id="portfolio" class="section-container">
+    <h2>Portfoloi</h2>
+    <ul>
+      <li>
+        <h3>自己紹介ポートフォリオ</h3>
+        <p>このサイトのこと。製作時間は15時間程度。いろいろなギミックを入れることに注力しました。
+          筋肉の写真のホバーシステムがお気に入りです。デザインも１から考えたため苦労しました。レスポンシブルデザインも調節し、スマホでもPCでも見れるサイトを作りました。
+          企業の方やクライアント様が、頼みたいと思えるられたら幸いです。
+        </p>
+        <a href="#">自己紹介ポートフォリオ</a>
+      </li>
+      <li>
+        <h3>IKEA様のホームページの一部分の模写</h3>
+        <p>HTML/CSSを学習したあと初めて作ったサイトです。製作時間は30時間程度。HTML/CSSはサルワカという2019年の古いインターネット上の完全無料のサイトで学習しました。プロゲートなどは有料プランを強制してきて嫌でやめました。
+          IKEA様を模写対象にした理由はレスポンシブルデザインが細かく、レイアウトが比較的単純だと感じたためです。
+          レスポンシブルデザインが細かく設定されており大変でした。
+        </p>
+        <a href="https://komatsu3569.github.io/Copy-IKEA/" target="_blank">IKEA様模写</a>
+      </li>
+    </ul>
+   </div>
+</main>
+<footer>
+<p>&copy 2026 Komatsu Masaharu</p>
+</footer>
+</body>
+</html>
